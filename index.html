@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RFClassic</title>
+    <meta name="description" content="RFClassic — epic MMO adventures. Play free or expand your journey." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="#">RFClassic</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <nav class="nav-links">
+          <a href="#game">Game</a>
+          <a href="#news">News</a>
+          <a href="#media">Media</a>
+          <a href="#expansion" class="accent">Buy Expansion</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="home" aria-label="Hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <h1>Return to the Classic Realm</h1>
+          <p>Forge your legend in a living world. Team up, explore, and conquer.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#play">Play Free</a>
+            <a class="btn btn-secondary" href="#expansion">Buy Expansion</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trailer / Media -->
+      <section class="media" id="media" aria-label="Trailer">
+        <div class="container">
+          <h2 class="section-title">Watch the Trailer</h2>
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Game Trailer"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- News -->
+      <section class="news" id="news" aria-label="Latest News">
+        <div class="container">
+          <h2 class="section-title">Latest News</h2>
+          <div class="cards">
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1618171489675-1691f0379c29?q=80&w=1200&auto=format&fit=crop" alt="Expansion" />
+              <div class="card-body">
+                <h3>Expansion Announced</h3>
+                <p>New lands, elite specializations, and challenging raids arrive this season.</p>
+                <a class="card-link" href="#">Read more →</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1549049950-8b9d9aacc104?q=80&w=1200&auto=format&fit=crop" alt="Events" />
+              <div class="card-body">
+                <h3>Festival Returns</h3>
+                <p>Celebrate with limited-time events, cosmetics, and community challenges.</p>
+                <a class="card-link" href="#">Read more →</a>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1200&auto=format&fit=crop" alt="Update" />
+              <div class="card-body">
+                <h3>Balance Update</h3>
+                <p>Class adjustments and quality-of-life improvements across the board.</p>
+                <a class="card-link" href="#">Read more →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Expansion CTA -->
+      <section class="cta" id="expansion" aria-label="Expansion CTA">
+        <div class="container cta-content">
+          <h2>Buy the Expansion</h2>
+          <p>Unlock new elite paths, master mounts, and journey through a sprawling campaign.</p>
+          <a class="btn btn-primary" href="#buy">Buy Now</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand">RFClassic</div>
+          <p class="muted">© 2025 RFClassic. All rights reserved.</p>
+        </div>
+        <nav class="footer-links">
+          <a href="#support">Support</a>
+          <a href="#status">Server Status</a>
+          <a href="#legal">Legal</a>
+        </nav>
+        <div class="social">
+          <a href="#">Twitter</a>
+          <a href="#">YouTube</a>
+          <a href="#">Discord</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
